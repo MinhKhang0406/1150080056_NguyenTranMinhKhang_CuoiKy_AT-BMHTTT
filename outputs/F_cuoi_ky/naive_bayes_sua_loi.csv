@@ -1,0 +1,7 @@
+﻿Tiền xử lý,Bài toán,Accuracy (%),Macro-F1 (%)
+Thô (giống giữa kỳ),nhị phân,65.8,53.93
+Thô (giống giữa kỳ),10 lớp,26.82,11.39
+log1p + chuẩn hóa + one-hot,nhị phân,66.38,66.33
+log1p + chuẩn hóa + one-hot,10 lớp,18.07,15.33
++ biến đổi quantile chuẩn,nhị phân,72.55,72.53
++ biến đổi quantile chuẩn,10 lớp,49.61,25.88

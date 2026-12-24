@@ -1,0 +1,11 @@
+﻿Thuật toán,Cấu hình dùng khi tái lập
+KNN,"k=3, khoảng cách Euclid"
+5-NN,k=5
+C4.5,"cây quyết định entropy, min_samples_leaf=2"
+Naive Bayes,GaussianNB trên đặc trưng thô
+Adaboost,100 cây độ sâu 3
+Neural network,"MLP (64,32), early stopping"
+RF,200 cây
+SVM,"RBF C=10, huấn luyện trên mẫu phân tầng ≤ 20 000"
+XGBoost,"300 cây, depth 8, lr 0.1"
+Gradient boosting,HistGradientBoosting 200 vòng

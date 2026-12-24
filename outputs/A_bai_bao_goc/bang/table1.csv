@@ -1,0 +1,9 @@
+﻿Aspect,Previous work,Our innovative approach
+Detection methods,Limited to traditional ML techniques,"Integrates classical ML with advanced deep architectures, offering improved adaptability and dynamic threat reasoning"
+Dataset,Older benchmark datasets,"Employs UNSW-NB15 to reflect realistic, industrial-scale network conditions"
+Feature engineering,Basic handcrafted features,"Applies supervised, unsupervised, and deep learning driven feature extraction for enriched representation"
+Performance metrics,"Standard accuracy, precision, and recall","Expands evaluation with overfitting-aware metrics, real-time performance analysis, and interpretability tools such as SHAP and SciPy"
+Scalability,Limited scaling on large datasets,Achieves high scalability using distributed processing and GPU acceleration
+Deployment,Minimal consideration for deployment,Introduces practical deployment pipelines supporting continuous updates and adaptive model maintenance
+Testbed setup,Restricted setup variations,"Implements robust testing with cross-validation, hyperparameter search, and ablation studies"
+Novel contributions,Incremental enhancements,"Introduces new methodologies addressing core gaps in intrusion detection accuracy, transparency, and system resilience"

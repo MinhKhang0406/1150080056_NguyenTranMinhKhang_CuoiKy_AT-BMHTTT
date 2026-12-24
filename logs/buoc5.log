@@ -1,0 +1,27 @@
+[19:33:17] A0: da co, bo qua (xoa A0.json de chay lai)
+[19:33:17] A1: da co, bo qua (xoa A1.json de chay lai)
+[19:33:17] A2: da co, bo qua (xoa A2.json de chay lai)
+[19:33:17] A3: da co, bo qua (xoa A3.json de chay lai)
+[19:33:17] A4: da co, bo qua (xoa A4.json de chay lai)
+[19:33:17] B0: da co, bo qua (xoa B0.json de chay lai)
+[19:33:17] B1: da co, bo qua (xoa B1.json de chay lai)
+[19:33:17] B2: da co, bo qua (xoa B2.json de chay lai)
+[19:33:17] B3: da co, bo qua (xoa B3.json de chay lai)
+[19:33:17] B4: da co, bo qua (xoa B4.json de chay lai)
+[19:33:19]   hinh: F_cuoi_ky/bang_chinh_A
+[19:33:20]   hinh: F_cuoi_ky/fig_macro_f1_A
+[19:33:21]   hinh: F_cuoi_ky/fig_recall_per_class_A
+[19:33:29]   hinh: F_cuoi_ky/bang_bootstrap_A
+[19:33:32]   hinh: F_cuoi_ky/fig_pr_lop_hiem_A
+[19:33:39]   hinh: F_cuoi_ky/fig_confusion_A
+[19:33:40]   hinh: F_cuoi_ky/fig_calibration_A
+[19:33:42]   hinh: F_cuoi_ky/bang_chinh_B
+[19:33:43]   hinh: F_cuoi_ky/fig_macro_f1_B
+[19:33:45]   hinh: F_cuoi_ky/fig_recall_per_class_B
+[19:33:51]   hinh: F_cuoi_ky/bang_bootstrap_B
+[19:33:54]   hinh: F_cuoi_ky/fig_pr_lop_hiem_B
+[19:34:00]   hinh: F_cuoi_ky/fig_confusion_B
+[19:34:01]   hinh: F_cuoi_ky/fig_calibration_B
+[19:34:04]   hinh: F_cuoi_ky/naive_bayes_sua_loi
+[19:34:53]   hinh: F_cuoi_ky/do_tre
+[19:34:53] xong F

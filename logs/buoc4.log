@@ -1,0 +1,19 @@
+[19:30:32]   iid nhị phân xong
+[19:31:08]   iid 10 lớp xong
+[19:31:32]   noniid nhị phân xong
+[19:32:03]   noniid 10 lớp xong
+[19:32:05]   hinh: E_federated/fed_so_sanh
+[19:32:06]   hinh: E_federated/table2_tai_lap
+[19:32:08]   hinh: E_federated/table6_tai_lap
+[19:32:09]   hinh: E_federated/fig_table6
+[19:32:16]   DP (0.0, inf, np.float64(79.86), 79.59)
+[19:32:24]   DP (0.5, 86.45, np.float64(76.08), 76.01)
+[19:32:33]   DP (0.7, 21.43, np.float64(76.1), 76.03)
+[19:32:42]   DP (1.0, 10.11, np.float64(76.09), 76.02)
+[19:32:50]   DP (1.5, 5.19, np.float64(76.19), 76.11)
+[19:32:59]   DP (2.5, 2.68, np.float64(76.25), 76.18)
+[19:33:07]   DP (4.0, 1.58, np.float64(76.4), 76.31)
+[19:33:08]   hinh: E_federated/dp_epsilon
+[19:33:09]   hinh: E_federated/secure_aggregation
+[19:33:12]   hinh: E_federated/fig11_federated_tradeoffs
+[19:33:12] xong E

@@ -1,0 +1,9 @@
+﻿Mô hình,Macro-F1 (%),Accuracy (%),False alarm (%),Detection (%),Độ trễ p50 (ms),Thông lượng (flow/s),Dung lượng (MB)
+XGBoost (baseline),59.52,78.29,23.3,94.54,9.16,56337,11.71
+Teacher: Ensemble + FE + ngưỡng,61.3,77.28,25.6,95.95,122.16,13423,358.62
+Student nhỏ – chưng cất,53.98,73.59,29.35,96.71,5.26,223033,0.88
+Student nhỏ – nhãn thật (đối chứng),56.15,77.8,24.12,96.05,7.56,197556,0.74
+Student vừa – chưng cất,59.96,77.46,24.84,96.38,8.06,117527,6.57
+Student vừa – nhãn thật (đối chứng),59.71,78.25,23.16,94.66,7.8,112064,4.37
+Student vừa + FE – chưng cất,59.78,77.63,25.01,96.75,21.29,67755,6.66
+Student vừa + FE – nhãn thật (đối chứng),59.84,78.63,23.15,95.63,20.46,79095,4.34

@@ -1,0 +1,11 @@
+﻿Attack type,Pcaps,Train data,Percent (%),Detection method
+Normal,2218761,56000,87.35,Supervised learning
+Fuzzers,24246,18184,0.95,Unsupervised learning
+Analysis,2677,2000,0.11,RF
+Backdoors,2329,1746,0.09,SVM and 5-NN
+DoS,16353,12264,0.64,KNN and C4.5
+Exploits,44525,33393,1.75,Naïve Bayes and KNN
+Generic,215481,40000,8.48,Supervised learning with SVM
+Recon,13987,10491,0.55,Neural network
+Shellcode,1511,1133,0.06,"Adaboost, C4.5, KNN"
+Worms,174,130,0.01,Unsupervised learning

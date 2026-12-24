@@ -1,0 +1,11 @@
+﻿Lớp bị ẩn,n test,MSP AUROC,MSP TPR@FPR5%,Entropy AUROC,Entropy TPR@FPR5%,IsoForest AUROC,IsoForest TPR@FPR5%,Bị phân nhầm nhiều nhất thành
+Generic,3399,82.98,32.54,86.11,6.06,86.53,44.63,Fuzzers (60%)
+Exploits,7041,66.91,13.11,72.15,18.04,65.03,4.46,DoS (70%)
+Fuzzers,4321,78.79,18.91,79.05,17.43,50.64,6.06,Normal (71%)
+DoS,1163,62.79,7.31,66.33,10.58,48.3,6.1,Exploits (83%)
+Reconnaissance,2215,81.0,48.58,84.82,52.51,25.53,0.0,Fuzzers (37%)
+Analysis,58,78.94,24.14,81.2,3.45,24.38,5.17,Exploits (50%)
+Backdoor,57,76.23,19.3,84.74,19.3,24.27,0.0,Exploits (77%)
+Shellcode,365,87.13,52.88,92.67,64.93,39.18,0.0,Exploits (39%)
+Worms,43,64.94,16.28,70.27,16.28,42.54,4.65,Exploits (86%)
+Trung bình,18662,75.52,25.89,79.7,23.18,45.16,7.9,

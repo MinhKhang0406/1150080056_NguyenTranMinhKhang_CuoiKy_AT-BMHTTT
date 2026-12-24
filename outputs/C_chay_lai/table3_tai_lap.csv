@@ -1,0 +1,10 @@
+﻿Attack category,Bài báo DR/FPR (%),Thuật toán (bài báo),Tái lập DR/FPR (%),Tốt nhất khi tái lập,Recall 10 lớp (%)
+DoS,99.9 / 0.1,RF,99.40 / 24.89,XGBoost,33.4
+Reconnaissance,99.8 / 0.2,SVM,99.86 / 24.89,XGBoost,84.9
+Exploits,99.7 / 0.15,RF,99.20 / 24.89,XGBoost,93.1
+Fuzzers,99.5 / 0.3,Neural network,91.14 / 25.14,Gradient boosting,74.0
+Shellcode,99.6 / 0.25,XGBoost,99.45 / 25.14,Gradient boosting,78.6
+Generic,99.7 / 0.1,RF,100.00 / 24.89,XGBoost,86.1
+Worms,99.4 / 0.35,XGBoost,100.00 / 24.89,XGBoost,41.9
+Backdoor,99.2 / 0.4,Neural network,100.00 / 24.89,XGBoost,56.1
+Analysis,99.1 / 0.3,Gradient boosting,98.28 / 29.97,SVM,0.0

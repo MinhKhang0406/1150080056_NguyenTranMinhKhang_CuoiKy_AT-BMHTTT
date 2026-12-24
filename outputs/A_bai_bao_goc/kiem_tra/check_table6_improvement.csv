@@ -1,0 +1,10 @@
+﻿Attack type,Local,Aggregated,Công bố (%),Tính theo công thức (%),Kết luận
+DoS,97.5,99.98,2.48,2.54,LỆCH
+Reconnaissance,97.8,99.97,2.17,2.22,khớp
+Exploits,96.9,99.75,2.85,2.94,LỆCH
+Fuzzers,96.3,99.65,3.35,3.48,LỆCH
+Shellcode,95.4,99.5,4.1,4.3,LỆCH
+Generic,97.6,99.8,2.2,2.25,khớp
+Worms,94.5,99.2,4.7,4.97,LỆCH
+Backdoor,96.1,99.7,3.6,3.75,LỆCH
+Analysis,95.9,99.6,3.7,3.86,LỆCH

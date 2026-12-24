@@ -1,0 +1,53 @@
+[19:35:43] == distill
+[19:35:46] distill: teacher gan nhan tren du lieu goc + 2 ban nhieu
+[19:36:38]   XGBoost (baseline)                         macroF1=59.52 p50=9.16ms 11.71MB
+[19:36:57]   Teacher: Ensemble + FE + ngưỡng            macroF1=61.3 p50=122.16ms 358.62MB
+[19:37:17]   Student nhỏ – chưng cất                    macroF1=53.98 p50=5.26ms 0.88MB
+[19:37:18]   Student nhỏ – nhãn thật (đối chứng)        macroF1=56.15 p50=7.56ms 0.74MB
+[19:38:26]   Student vừa – chưng cất                    macroF1=59.96 p50=8.06ms 6.57MB
+[19:38:27]   Student vừa – nhãn thật (đối chứng)        macroF1=59.71 p50=7.80ms 4.37MB
+[19:40:16]   Student vừa + FE – chưng cất               macroF1=59.78 p50=21.29ms 6.66MB
+[19:40:19]   Student vừa + FE – nhãn thật (đối chứng)   macroF1=59.84 p50=20.46ms 4.34MB
+[19:40:21]   hinh: H_nang_cap/nen_mo_hinh
+[19:40:24]   hinh: H_nang_cap/nen_mo_hinh_bootstrap
+[19:40:25]   hinh: H_nang_cap/fig_nen_mo_hinh
+[19:40:25] == fedprox
+[19:40:33]   FedProx nhị phân seed0 mu=0.0: macroF1=84.12 val=83.91
+[19:40:41]   FedProx nhị phân seed0 mu=0.01: macroF1=83.96 val=84.15
+[19:40:50]   FedProx nhị phân seed0 mu=0.1: macroF1=82.34 val=84.15
+[19:40:57]   FedProx nhị phân seed0 mu=1.0: macroF1=78.45 val=85.38
+[19:41:05]   FedProx nhị phân seed1 mu=0.0: macroF1=83.73 val=82.93
+[19:41:14]   FedProx nhị phân seed1 mu=0.01: macroF1=83.26 val=82.75
+[19:41:22]   FedProx nhị phân seed1 mu=0.1: macroF1=81.81 val=83.12
+[19:41:29]   FedProx nhị phân seed1 mu=1.0: macroF1=78.69 val=84.02
+[19:41:37]   FedProx nhị phân seed2 mu=0.0: macroF1=85.16 val=83.52
+[19:41:46]   FedProx nhị phân seed2 mu=0.01: macroF1=84.88 val=83.52
+[19:41:54]   FedProx nhị phân seed2 mu=0.1: macroF1=82.32 val=83.57
+[19:42:01]   FedProx nhị phân seed2 mu=1.0: macroF1=78.98 val=84.78
+[19:42:10]   FedProx 10 lớp seed0 mu=0.0: macroF1=26.56 val=25.37
+[19:42:19]   FedProx 10 lớp seed0 mu=0.01: macroF1=26.77 val=25.70
+[19:42:28]   FedProx 10 lớp seed0 mu=0.1: macroF1=21.92 val=25.15
+[19:42:36]   FedProx 10 lớp seed0 mu=1.0: macroF1=17.07 val=21.39
+[19:42:45]   FedProx 10 lớp seed1 mu=0.0: macroF1=25.86 val=27.40
+[19:42:54]   FedProx 10 lớp seed1 mu=0.01: macroF1=25.32 val=28.02
+[19:43:03]   FedProx 10 lớp seed1 mu=0.1: macroF1=22.13 val=25.04
+[19:43:12]   FedProx 10 lớp seed1 mu=1.0: macroF1=16.91 val=19.17
+[19:43:21]   FedProx 10 lớp seed2 mu=0.0: macroF1=25.24 val=26.77
+[19:43:29]   FedProx 10 lớp seed2 mu=0.01: macroF1=24.53 val=26.51
+[19:43:37]   FedProx 10 lớp seed2 mu=0.1: macroF1=22.19 val=26.04
+[19:43:47]   FedProx 10 lớp seed2 mu=1.0: macroF1=19.38 val=22.98
+[19:43:48]   hinh: H_nang_cap/fedprox_so_sanh
+[19:43:50]   hinh: H_nang_cap/fig_fedprox
+[19:43:50] == openset
+[19:43:57]   open-set Generic: AUROC MSP=82.98 Entropy=86.11 IF=86.53  nham thanh Fuzzers (60%)
+[19:44:03]   open-set Exploits: AUROC MSP=66.91 Entropy=72.15 IF=65.03  nham thanh DoS (70%)
+[19:44:10]   open-set Fuzzers: AUROC MSP=78.79 Entropy=79.05 IF=50.64  nham thanh Normal (71%)
+[19:44:17]   open-set DoS: AUROC MSP=62.79 Entropy=66.33 IF=48.3  nham thanh Exploits (83%)
+[19:44:24]   open-set Reconnaissance: AUROC MSP=81.0 Entropy=84.82 IF=25.53  nham thanh Fuzzers (37%)
+[19:44:32]   open-set Analysis: AUROC MSP=78.94 Entropy=81.2 IF=24.38  nham thanh Exploits (50%)
+[19:44:39]   open-set Backdoor: AUROC MSP=76.23 Entropy=84.74 IF=24.27  nham thanh Exploits (77%)
+[19:44:47]   open-set Shellcode: AUROC MSP=87.13 Entropy=92.67 IF=39.18  nham thanh Exploits (39%)
+[19:44:55]   open-set Worms: AUROC MSP=64.94 Entropy=70.27 IF=42.54  nham thanh Exploits (86%)
+[19:44:56]   hinh: H_nang_cap/tan_cong_la
+[19:44:57]   hinh: H_nang_cap/fig_tan_cong_la
+[19:44:57] xong H

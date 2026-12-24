@@ -1,0 +1,6 @@
+﻿So sánh,Δ macro-F1 (điểm %),95% bootstrap
+Student vừa: chưng cất so với nhãn thật,+0.25,[-1.20; +1.61]
+Teacher so với Student vừa (chưng cất),+1.33,[+0.41; +2.53]
+Student vừa + FE: chưng cất so với nhãn thật,-0.06,[-1.32; +1.32]
+Teacher so với Student vừa + FE (chưng cất),+1.52,[+0.62; +2.52]
+XGBoost nhỏ + FE (nhãn thật) so với XGBoost baseline,+0.32,[-0.70; +1.41]

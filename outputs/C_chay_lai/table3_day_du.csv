@@ -1,0 +1,46 @@
+﻿category,model,DR,FPR,recall10
+DoS,RF,99.57,26.02,31.47
+DoS,SVM,99.14,29.97,9.46
+DoS,Neural network,98.88,28.72,17.11
+DoS,XGBoost,99.4,24.89,33.45
+DoS,Gradient boosting,99.23,25.14,29.75
+Reconnaissance,RF,99.95,26.02,83.88
+Reconnaissance,SVM,99.73,29.97,80.99
+Reconnaissance,Neural network,99.59,28.72,85.1
+Reconnaissance,XGBoost,99.86,24.89,84.92
+Reconnaissance,Gradient boosting,99.91,25.14,85.69
+Exploits,RF,99.4,26.02,93.48
+Exploits,SVM,99.47,29.97,89.87
+Exploits,Neural network,99.38,28.72,89.25
+Exploits,XGBoost,99.2,24.89,93.13
+Exploits,Gradient boosting,99.36,25.14,92.52
+Fuzzers,RF,88.78,26.02,69.22
+Fuzzers,SVM,87.41,29.97,47.93
+Fuzzers,Neural network,85.05,28.72,65.54
+Fuzzers,XGBoost,87.36,24.89,69.5
+Fuzzers,Gradient boosting,91.14,25.14,73.99
+Shellcode,RF,99.45,26.02,68.77
+Shellcode,SVM,99.18,29.97,44.11
+Shellcode,Neural network,99.18,28.72,60.27
+Shellcode,XGBoost,98.9,24.89,79.73
+Shellcode,Gradient boosting,99.45,25.14,78.63
+Generic,RF,100.0,26.02,85.44
+Generic,SVM,99.91,29.97,80.26
+Generic,Neural network,99.88,28.72,80.85
+Generic,XGBoost,100.0,24.89,86.05
+Generic,Gradient boosting,99.97,25.14,86.32
+Worms,RF,100.0,26.02,13.95
+Worms,SVM,100.0,29.97,6.98
+Worms,Neural network,100.0,28.72,9.3
+Worms,XGBoost,100.0,24.89,41.86
+Worms,Gradient boosting,100.0,25.14,53.49
+Backdoor,RF,100.0,26.02,57.89
+Backdoor,SVM,100.0,29.97,7.02
+Backdoor,Neural network,100.0,28.72,35.09
+Backdoor,XGBoost,100.0,24.89,56.14
+Backdoor,Gradient boosting,100.0,25.14,57.89
+Analysis,RF,91.38,26.02,0.0
+Analysis,SVM,98.28,29.97,0.0
+Analysis,Neural network,89.66,28.72,0.0
+Analysis,XGBoost,72.41,24.89,0.0
+Analysis,Gradient boosting,72.41,25.14,0.0

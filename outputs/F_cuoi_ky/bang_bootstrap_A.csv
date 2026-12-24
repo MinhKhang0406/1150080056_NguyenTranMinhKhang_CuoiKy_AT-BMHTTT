@@ -1,0 +1,10 @@
+﻿So với XGBoost,Δ Macro-F1 (điểm %),CI 95% bootstrap,Số lần thắng,Kết luận
+LR,-20.16,[-22.22; -18.04],0/5,kém hơn
+RF,-4.44,[-6.44; -2.53],0/5,kém hơn
+XGB-CW,+1.08,[+0.03; +2.32],5/5,tốt hơn
+XGB-CW-Cal-Tune,+2.48,[+0.97; +3.96],4/5,tốt hơn
+XGB-Focal,+0.38,[-0.73; +1.56],5/5,chưa khác biệt rõ
+LightGBM-CW,+1.52,[+0.42; +2.79],5/5,tốt hơn
+Ensemble (không FE),+0.60,[-0.51; +1.83],4/5,chưa khác biệt rõ
+Ensemble + FE,+1.49,[+0.26; +2.83],5/5,tốt hơn
+Đề xuất: Ensemble + FE + ngưỡng,+1.77,[+0.13; +3.47],5/5,tốt hơn

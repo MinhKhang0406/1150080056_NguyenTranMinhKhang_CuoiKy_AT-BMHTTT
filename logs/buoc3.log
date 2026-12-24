@@ -1,0 +1,85 @@
+[19:06:44]   P1_sach | nhị phân | KNN                acc=80.79 F1=77.36 AUC=0.8935 (0s)
+[19:06:46]   P1_sach | nhị phân | C4.5               acc=81.94 F1=78.24 AUC=0.8519 (2s)
+[19:06:58]   P1_sach | nhị phân | 5-NN               acc=80.88 F1=77.60 AUC=0.9146 (0s)
+[19:06:58]   P1_sach | nhị phân | Naive Bayes        acc=65.80 F1=30.54 AUC=0.6979 (0s)
+[19:07:54]   P1_sach | nhị phân | Adaboost           acc=82.09 F1=79.51 AUC=0.9671 (56s)
+[19:08:00]   P1_sach | nhị phân | Neural network     acc=80.12 F1=77.49 AUC=0.9515 (5s)
+[19:08:10]   P1_sach | nhị phân | RF                 acc=82.22 F1=79.54 AUC=0.9600 (10s)
+[19:08:42]   P1_sach | nhị phân | SVM                acc=79.55 F1=77.11 AUC=0.9397 (7s)
+[19:08:48]   P1_sach | nhị phân | XGBoost            acc=82.77 F1=79.97 AUC=0.9666 (5s)
+[19:08:52]   P1_sach | nhị phân | Gradient boosting  acc=82.94 F1=80.28 AUC=0.9719 (3s)
+[19:09:04]   P1_sach | 10 lớp | KNN                acc=74.70 F1=47.55 AUC=0.7905 (0s)
+[19:09:08]   P1_sach | 10 lớp | C4.5               acc=75.68 F1=55.52 AUC=0.8060 (4s)
+[19:09:19]   P1_sach | 10 lớp | 5-NN               acc=74.91 F1=47.37 AUC=0.8106 (0s)
+[19:09:19]   P1_sach | 10 lớp | Naive Bayes        acc=26.82 F1=11.39 AUC=0.6568 (0s)
+[19:10:32]   P1_sach | 10 lớp | Adaboost           acc=71.69 F1=47.03 AUC=0.9077 (71s)
+[19:10:42]   P1_sach | 10 lớp | Neural network     acc=74.56 F1=47.04 AUC=0.9446 (10s)
+[19:10:54]   P1_sach | 10 lớp | RF                 acc=77.99 F1=55.68 AUC=0.9677 (11s)
+[19:11:43]   P1_sach | 10 lớp | SVM                acc=75.22 F1=42.50 AUC=0.8500 (8s)
+[19:12:25]   P1_sach | 10 lớp | XGBoost            acc=78.22 F1=59.50 AUC=0.9745 (41s)
+[19:12:55]   P1_sach | 10 lớp | Gradient boosting  acc=78.66 F1=59.54 AUC=0.9731 (28s)
+[19:12:58]   P2_testfile_80_20 | nhị phân | KNN                acc=96.33 F1=96.64 AUC=0.9849 (0s)
+[19:12:59]   P2_testfile_80_20 | nhị phân | C4.5               acc=96.86 F1=97.14 AUC=0.9718 (1s)
+[19:13:01]   P2_testfile_80_20 | nhị phân | 5-NN               acc=96.29 F1=96.60 AUC=0.9895 (0s)
+[19:13:01]   P2_testfile_80_20 | nhị phân | Naive Bayes        acc=71.65 F1=75.73 AUC=0.8123 (0s)
+[19:13:33]   P2_testfile_80_20 | nhị phân | Adaboost           acc=96.58 F1=96.89 AUC=0.9956 (31s)
+[19:13:41]   P2_testfile_80_20 | nhị phân | Neural network     acc=96.74 F1=97.02 AUC=0.9950 (9s)
+[19:13:48]   P2_testfile_80_20 | nhị phân | RF                 acc=97.83 F1=98.02 AUC=0.9975 (6s)
+[19:13:59]   P2_testfile_80_20 | nhị phân | SVM                acc=96.17 F1=96.49 AUC=0.9891 (7s)
+[19:14:03]   P2_testfile_80_20 | nhị phân | XGBoost            acc=98.14 F1=98.30 AUC=0.9983 (4s)
+[19:14:06]   P2_testfile_80_20 | nhị phân | Gradient boosting  acc=97.84 F1=98.02 AUC=0.9975 (3s)
+[19:14:09]   P2_testfile_80_20 | 10 lớp | KNN                acc=85.38 F1=50.42 AUC=0.8051 (0s)
+[19:14:11]   P2_testfile_80_20 | 10 lớp | C4.5               acc=85.12 F1=51.72 AUC=0.8574 (2s)
+[19:14:14]   P2_testfile_80_20 | 10 lớp | 5-NN               acc=85.44 F1=50.57 AUC=0.8433 (0s)
+[19:14:14]   P2_testfile_80_20 | 10 lớp | Naive Bayes        acc=41.17 F1=15.59 AUC=0.7321 (0s)
+[19:14:55]   P2_testfile_80_20 | 10 lớp | Adaboost           acc=79.05 F1=47.62 AUC=0.9489 (40s)
+[19:15:08]   P2_testfile_80_20 | 10 lớp | Neural network     acc=86.66 F1=51.39 AUC=0.9780 (13s)
+[19:15:15]   P2_testfile_80_20 | 10 lớp | RF                 acc=87.31 F1=54.97 AUC=0.9430 (7s)
+[19:16:04]   P2_testfile_80_20 | 10 lớp | SVM                acc=86.18 F1=49.41 AUC=0.9266 (10s)
+[19:16:40]   P2_testfile_80_20 | 10 lớp | XGBoost            acc=87.90 F1=61.26 AUC=0.9809 (36s)
+[19:17:04]   P2_testfile_80_20 | 10 lớp | Gradient boosting  acc=88.58 F1=61.46 AUC=0.9819 (23s)
+[19:17:06]   P3_ro_ri_id | nhị phân | KNN                acc=98.28 F1=98.44 AUC=0.9938 (0s)
+[19:17:07]   P3_ro_ri_id | nhị phân | C4.5               acc=100.00 F1=100.00 AUC=1.0000 (0s)
+[19:17:09]   P3_ro_ri_id | nhị phân | 5-NN               acc=98.29 F1=98.45 AUC=0.9962 (0s)
+[19:17:09]   P3_ro_ri_id | nhị phân | Naive Bayes        acc=72.93 F1=76.70 AUC=0.8262 (0s)
+[19:17:10]   P3_ro_ri_id | nhị phân | Adaboost           acc=96.47 F1=96.87 AUC=0.9994 (1s)
+[19:17:14]   P3_ro_ri_id | nhị phân | Neural network     acc=98.76 F1=98.87 AUC=0.9989 (4s)
+[19:17:20]   P3_ro_ri_id | nhị phân | RF                 acc=99.93 F1=99.93 AUC=1.0000 (5s)
+[19:17:26]   P3_ro_ri_id | nhị phân | SVM                acc=98.76 F1=98.87 AUC=0.9981 (4s)
+[19:17:28]   P3_ro_ri_id | nhị phân | XGBoost            acc=99.98 F1=99.98 AUC=1.0000 (2s)
+[19:17:30]   P3_ro_ri_id | nhị phân | Gradient boosting  acc=99.99 F1=99.99 AUC=1.0000 (2s)
+[19:17:34]   hinh: C_chay_lai/table4_tai_lap_binary
+[19:17:38]   hinh: C_chay_lai/table4_tai_lap_10class
+[19:17:41]   hinh: C_chay_lai/cau_hinh_thuat_toan
+[19:17:44]   hinh: C_chay_lai/fig_table4_so_sanh
+[19:17:46]   hinh: C_chay_lai/table3_tai_lap
+[19:17:58]   hinh: C_chay_lai/fig02c_shap_beeswarm
+[19:18:00]   hinh: C_chay_lai/fig02a_importance_9_dac_trung
+[19:18:01]   hinh: C_chay_lai/fig02b_shap_top15
+[19:18:04]   hinh: C_chay_lai/fig04_traffic_volume
+[19:18:09]   hinh: C_chay_lai/fig10_pr_roc_packet_flow
+[19:18:16]   hinh: C_chay_lai/fig12_confusion_P1_sach
+[19:18:24]   hinh: C_chay_lai/fig12_confusion_P3_ro_ri
+[19:18:29]   hinh: C_chay_lai/fig_confusion10_RF
+[19:18:34]   hinh: C_chay_lai/fig_confusion10_XGBoost
+[19:19:17]   hinh: C_chay_lai/fig13_train_test_loss
+[19:20:01]   fig14 KNN: 80.79
+[19:20:11]   fig14 C4.5: 81.94
+[19:20:55]   fig14 5-NN: 80.88
+[19:20:57]   fig14 Naive Bayes: 65.80
+[19:23:57]   fig14 Adaboost: 82.09
+[19:24:35]   fig14 Neural network: 81.39
+[19:25:16]   fig14 RF: 82.45
+[19:27:06]   fig14 SVM: 79.10
+[19:27:09]   hinh: C_chay_lai/fig14_model_accuracy
+[19:27:33]    {'Trường hợp': 'A. Chính thức, đã khử trùng', 'Số train': '99,268', 'Số test': '52,418', 'RF acc nhị phân (%)': np.float64(82.22), 'RF acc 10 lớp (%)': np.float64(77.99)}
+[19:28:11]    {'Trường hợp': 'B. Chính thức, giữ dòng trùng', 'Số train': '175,341', 'Số test': '82,332', 'RF acc nhị phân (%)': np.float64(87.13), 'RF acc 10 lớp (%)': np.float64(75.44)}
+[19:29:18]    {'Trường hợp': 'C. Gộp 2 file, chia 80/20', 'Số train': '206,138', 'Số test': '51,535', 'RF acc nhị phân (%)': np.float64(95.24), 'RF acc 10 lớp (%)': np.float64(82.94)}
+[19:29:28]    {'Trường hợp': 'D. testing-set, chia 80/20', 'Số train': '65,865', 'Số test': '16,467', 'RF acc nhị phân (%)': np.float64(97.83), 'RF acc 10 lớp (%)': np.float64(87.31)}
+[19:29:36]    {'Trường hợp': 'E. D + cột id (rò rỉ)', 'Số train': '65,865', 'Số test': '16,467', 'RF acc nhị phân (%)': np.float64(99.93), 'RF acc 10 lớp (%)': np.float64(89.8)}
+[19:29:46]    {'Trường hợp': 'F. testing-set, chia 90/10 + id (rò rỉ)', 'Số train': '74,098', 'Số test': '8,234', 'RF acc nhị phân (%)': np.float64(99.91), 'RF acc 10 lớp (%)': np.float64(89.73)}
+[19:29:47]    {'Trường hợp': 'G. CHỈ cột id (rò rỉ)', 'Số train': '65,865', 'Số test': '16,467', 'RF acc nhị phân (%)': np.float64(100.0), 'RF acc 10 lớp (%)': np.float64(71.51)}
+[19:29:58]    {'Trường hợp': 'H. Chấm trên chính tập huấn luyện (sai)', 'Số train': '82,332', 'Số test': '82,332', 'RF acc nhị phân (%)': np.float64(99.99), 'RF acc 10 lớp (%)': np.float64(93.6)}
+[19:29:59]   hinh: D_kiem_toan_ro_ri/kiem_toan_ro_ri
+[19:30:00]   hinh: D_kiem_toan_ro_ri/fig_kiem_toan_ro_ri
+[19:30:01] xong C + D

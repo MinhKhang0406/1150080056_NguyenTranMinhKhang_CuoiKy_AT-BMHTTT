@@ -1,0 +1,8 @@
+{
+  "quick": false,
+  "protocols": {
+    "P1_sach": "P1 Sạch (train→test chính thức, khử trùng)",
+    "P2_testfile_80_20": "P2 testing-set chia 80/20",
+    "P3_ro_ri_id": "P3 như P2 + cột id (RÒ RỈ)"
+  }
+}

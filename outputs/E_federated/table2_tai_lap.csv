@@ -1,0 +1,9 @@
+﻿ID,Device type,Records,Attack types,Rounds,C-Cost bài báo (MB),C-Cost đo được (MB)
+1,IoT Sensor (Type A),5000,"DoS, Exploits",20,1.5,0.67
+2,Industrial gateway,10000,"Fuzzers, Reconnaissance",25,2.1,0.83
+3,IoT hub,8000,"Backdoor, Shellcode",15,1.8,0.5
+4,Router,15000,"DoS, Worms",30,2.3,1.0
+5,Edge server,12000,"Analysis, Reconnaissance",18,1.9,0.6
+6,Industrial PC,7500,"Generic, Fuzzers",22,2.0,0.73
+7,IoT gateway,9200,"Backdoor, Reconnaissance",27,2.5,0.9
+8,Smart meter,6800,"Shellcode, Worms",19,1.7,0.63

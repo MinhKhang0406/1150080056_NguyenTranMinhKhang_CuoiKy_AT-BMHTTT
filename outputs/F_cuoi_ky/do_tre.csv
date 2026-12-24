@@ -1,0 +1,3 @@
+﻿Mô hình,Độ trễ 1 luồng p50 (ms),p95 (ms),Thông lượng (flow/s)
+XGBoost,9.15,9.8,61806
+Đề xuất: Ensemble + FE + ngưỡng,124.3,133.86,12223

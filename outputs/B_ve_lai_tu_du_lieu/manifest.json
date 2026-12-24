@@ -1,0 +1,47 @@
+{
+  "env": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": 12,
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "lightgbm": "4.7.0",
+      "matplotlib": "3.11.2",
+      "shap": "0.54.1",
+      "pymupdf": "2.2"
+    }
+  },
+  "source": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+  "license": "Free for academic research; cite Moustafa & Slay (2015, 2016).",
+  "files": {
+    "UNSW_NB15_training-set.csv": {
+      "sha256": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa",
+      "bytes": 32293018
+    },
+    "UNSW_NB15_testing-set.csv": {
+      "sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559",
+      "bytes": 15380800
+    }
+  },
+  "cleaning": {
+    "train": {
+      "rows": 175341,
+      "duplicates": 45545,
+      "label_conflicts": 30528,
+      "kept": 99268
+    },
+    "test": {
+      "rows": 82332,
+      "duplicates": 20152,
+      "label_conflicts": 8809,
+      "kept": 53371
+    },
+    "cross_removed": 953,
+    "test_final": 52418
+  },
+  "train_rows_dup_pct": 42.37514329221346,
+  "test_rows_dup_pct": 34.47748141670311
+}

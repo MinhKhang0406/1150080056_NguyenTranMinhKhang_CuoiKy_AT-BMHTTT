@@ -1,0 +1,10 @@
+﻿Attack type,Local model accuracy (%),Aggregated model accuracy (%),Improvement (%)
+DoS,97.5,99.98,2.48
+Reconnaissance,97.8,99.97,2.17
+Exploits,96.9,99.75,2.85
+Fuzzers,96.3,99.65,3.35
+Shellcode,95.4,99.5,4.1
+Generic,97.6,99.8,2.2
+Worms,94.5,99.2,4.7
+Backdoor,96.1,99.7,3.6
+Analysis,95.9,99.6,3.7

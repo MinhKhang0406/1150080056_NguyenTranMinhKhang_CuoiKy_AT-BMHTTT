@@ -1,0 +1,29 @@
+﻿Phân chia,Bài toán,Phương pháp,Accuracy (%),Macro-F1 (%)
+iid,nhị phân,Local-only (TB 8 máy),79.08,78.82
+iid,nhị phân,FedAvg-MLP,79.84,79.53
+iid,nhị phân,Tập trung MLP,80.32,80.04
+iid,nhị phân,FedForest (hợp cây),81.23,80.99
+iid,nhị phân,FedForest class-aware (đề xuất),81.23,80.99
+iid,nhị phân,Federated XGBoost (xoay vòng),82.05,81.73
+iid,nhị phân,Tập trung RF,82.13,81.84
+iid,10 lớp,Local-only (TB 8 máy),72.07,37.53
+iid,10 lớp,FedAvg-MLP,74.87,37.96
+iid,10 lớp,Tập trung MLP,76.78,43.87
+iid,10 lớp,FedForest (hợp cây),76.87,47.98
+iid,10 lớp,FedForest class-aware (đề xuất),76.87,47.98
+iid,10 lớp,Federated XGBoost (xoay vòng),77.03,53.81
+iid,10 lớp,Tập trung RF,77.66,54.89
+noniid,nhị phân,Local-only (TB 8 máy),74.45,69.49
+noniid,nhị phân,FedAvg-MLP,82.83,80.19
+noniid,nhị phân,Tập trung MLP,88.22,87.3
+noniid,nhị phân,FedForest (hợp cây),82.03,78.12
+noniid,nhị phân,FedForest class-aware (đề xuất),82.03,78.12
+noniid,nhị phân,Federated XGBoost (xoay vòng),79.4,74.12
+noniid,nhị phân,Tập trung RF,88.84,88.11
+noniid,10 lớp,Local-only (TB 8 máy),61.37,13.23
+noniid,10 lớp,FedAvg-MLP,64.44,15.54
+noniid,10 lớp,Tập trung MLP,78.12,43.0
+noniid,10 lớp,FedForest (hợp cây),68.21,18.28
+noniid,10 lớp,FedForest class-aware (đề xuất),73.15,43.48
+noniid,10 lớp,Federated XGBoost (xoay vòng),52.55,14.88
+noniid,10 lớp,Tập trung RF,78.78,52.6

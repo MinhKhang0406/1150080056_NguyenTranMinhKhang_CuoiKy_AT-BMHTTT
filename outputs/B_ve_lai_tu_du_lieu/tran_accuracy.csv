@@ -1,0 +1,4 @@
+﻿Tập,Số dòng,Trần accuracy 10 lớp (%),Trần accuracy nhị phân (%)
+Train,"175,341",90.75,99.82
+Test,"82,332",93.60,99.99
+Gộp,"257,673",91.39,99.74

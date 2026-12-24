@@ -1,0 +1,21 @@
+﻿Mục trong bài báo,Mức độ tái lập,File kết quả,Trạng thái
+Figure 1,Vẽ lại sơ đồ theo pipeline thật,C_chay_lai/fig01_pipeline.png,có
+Figure 2,Chạy thật (RF + SHAP) – số khác bài báo,C_chay_lai/fig02a_importance_9_dac_trung.png,có
+Figure 3,Khớp dữ liệu (testing-set),B_ve_lai_tu_du_lieu/fig03_correlation_matrix.png,có
+Figure 4,Chỉ cùng dạng hình – bài báo không nêu biến,C_chay_lai/fig04_traffic_volume.png,có
+Figure 5,"Khớp dữ liệu (dpkts, testing-set)",B_ve_lai_tu_du_lieu/fig05_packet_count_dpkts.png,có
+Figure 6,Khớp chính xác 10/10 số,B_ve_lai_tu_du_lieu/fig06_attack_distribution.png,có
+Figure 7,"Khớp dữ liệu (dur, testing-set)",B_ve_lai_tu_du_lieu/fig07_attack_duration.png,có
+Figure 8,Chỉ cùng dạng hình – không khớp hoàn toàn,B_ve_lai_tu_du_lieu/fig08_connection_frequency.png,có
+Figure 9,"Khớp dữ liệu (spkts, testing-set)",B_ve_lai_tu_du_lieu/fig09_packet_count_spkts.png,có
+Figure 10,Chạy thật – bài báo in AUC 0.52,C_chay_lai/fig10_pr_roc_packet_flow.png,có
+Figure 11,Chạy thật federated + DP – khác bài báo,E_federated/fig11_federated_tradeoffs.png,có
+Figure 12,Chạy thật – số khác bài báo,C_chay_lai/fig12_confusion_P1_sach.png,có
+Figure 13,Chạy thật 100 epoch – số khác,C_chay_lai/fig13_train_test_loss.png,có
+Figure 14,Chạy thật; trục x đổi thành % dữ liệu,C_chay_lai/fig14_model_accuracy.png,có
+Table 1,Bảng mô tả – chép lại,A_bai_bao_goc/bang/table1.png,có
+Table 2,Dựng lại 8 thiết bị thật,E_federated/table2_tai_lap.png,có
+Table 3,Chạy thật,C_chay_lai/table3_tai_lap.png,có
+Table 4,Chạy thật 3 giao thức,C_chay_lai/table4_tai_lap_binary.png,có
+Table 5,Cột Train data khớp; Pcaps chép từ bài báo,B_ve_lai_tu_du_lieu/table05_kiem_chung.png,có
+Table 6,Chạy thật FedAvg,E_federated/table6_tai_lap.png,có

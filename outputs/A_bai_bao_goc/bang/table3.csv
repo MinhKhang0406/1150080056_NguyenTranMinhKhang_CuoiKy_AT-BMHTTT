@@ -1,0 +1,10 @@
+﻿Attack category,Detection rate (%),False positive rate (%),Most effective algorithm
+DoS,99.9,0.1,RF
+Reconnaissance,99.8,0.2,SVM
+Exploits,99.7,0.15,RF
+Fuzzers,99.5,0.3,Neural network
+Shellcode,99.6,0.25,XGBoost
+Generic,99.7,0.1,RF
+Worms,99.4,0.35,XGBoost
+Backdoor,99.2,0.4,Neural network
+Analysis,99.1,0.3,Gradient boosting
